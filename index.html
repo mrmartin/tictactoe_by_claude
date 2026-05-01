@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Tic-Tac-Toe</h1>
+
+    <div class="controls">
+      <label for="difficulty">Difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard" selected>Hard</option>
+      </select>
+      <button id="restart" type="button">New Game</button>
+    </div>
+
+    <div id="status" class="status">Your turn (X)</div>
+
+    <div id="board" class="board" role="grid" aria-label="Tic-tac-toe board">
+      <button class="cell" data-index="0" aria-label="cell 1"></button>
+      <button class="cell" data-index="1" aria-label="cell 2"></button>
+      <button class="cell" data-index="2" aria-label="cell 3"></button>
+      <button class="cell" data-index="3" aria-label="cell 4"></button>
+      <button class="cell" data-index="4" aria-label="cell 5"></button>
+      <button class="cell" data-index="5" aria-label="cell 6"></button>
+      <button class="cell" data-index="6" aria-label="cell 7"></button>
+      <button class="cell" data-index="7" aria-label="cell 8"></button>
+      <button class="cell" data-index="8" aria-label="cell 9"></button>
+    </div>
+
+    <p class="hint">You play X. The AI plays O.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
